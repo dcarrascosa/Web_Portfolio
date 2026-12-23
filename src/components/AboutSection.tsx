@@ -1,13 +1,16 @@
 import { motion } from "framer-motion";
 import { Briefcase, Users, Lightbulb } from "lucide-react";
-
-const stats = [
-  { icon: Briefcase, value: "+20", label: "Años de experiencia" },
-  { icon: Users, value: "+70", label: "Clientes atendidos" },
-  { icon: Lightbulb, value: "+200", label: "Proyectos exitosos" },
-];
+import { useTranslation } from "react-i18next";
 
 const AboutSection = () => {
+  const { t } = useTranslation();
+
+  const stats = [
+    { icon: Briefcase, value: "+20", label: t("about.stats.experience") },
+    { icon: Users, value: "+70", label: t("about.stats.clients") },
+    { icon: Lightbulb, value: "+200", label: t("about.stats.projects") },
+  ];
+
   return (
     <section id="about" className="py-24 md:py-32">
       <div className="container px-6">
@@ -18,9 +21,9 @@ const AboutSection = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <p className="text-primary font-heading text-sm tracking-[0.2em] uppercase mb-3">Sobre mí</p>
+            <p className="text-primary font-heading text-sm tracking-[0.2em] uppercase mb-3">{t("about.sectionLabel")}</p>
             <h2 className="font-heading text-3xl md:text-5xl font-bold mb-8">
-              Tecnología con visión de negocio
+              {t("about.title")}
             </h2>
           </motion.div>
 
@@ -33,20 +36,14 @@ const AboutSection = () => {
           >
             <div className="md:col-span-3 space-y-5">
               <p className="text-secondary-foreground leading-relaxed text-lg">
-                Más de dos décadas de experiencia en consultoría y desarrollo de software me han 
-                enseñado que la mejor tecnología es la que resuelve problemas reales de negocio.
+                {t("about.paragraph1")}
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Como CTO de <span className="text-foreground font-medium">Grupo SADE</span>, 
-                lidero un equipo de más de 100 consultores e ingenieros de software, 
-                desarrollando soluciones que impulsan la transformación digital de empresas 
-                como Nationale-Nederlanden, Soliss y muchas más.
+                {t("about.paragraph2")} <span className="text-foreground font-medium">{t("about.paragraph2Company")}</span>,
+                {t("about.paragraph2End")}
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Creo firmemente en construir relaciones sólidas con las personas, 
-                trabajando directamente con clientes y equipos para convertir 
-                sus necesidades en realidad tecnológica. En mi equipo, 
-                hacemos tus sueños realidad.
+                {t("about.paragraph3")}
               </p>
             </div>
 

@@ -1,0 +1,116 @@
+{
+    "navbar": {
+        "about": "About Me",
+        "experience": "Experience",
+        "skills": "Skills",
+        "contact": "Contact"
+    },
+    "hero": {
+        "title": "Chief Technology Officer",
+        "name": "David",
+        "surname": "Carrascosa",
+        "description": "+20 years leading technology, consulting and software development. Currently driving digital transformation from",
+        "company": "Grupo SADE",
+        "location": "Madrid, Spain"
+    },
+    "about": {
+        "sectionLabel": "About Me",
+        "title": "Technology with Business Vision",
+        "paragraph1": "More than two decades of experience in consulting and software development have taught me that the best technology is the one that solves real business problems.",
+        "paragraph2": "As CTO of",
+        "paragraph2Company": "Grupo SADE",
+        "paragraph2End": "I lead a team of more than 100 consultants and software engineers, developing solutions that drive digital transformation for companies like Nationale-Nederlanden, Soliss and many more.",
+        "paragraph3": "I firmly believe in building solid relationships with people, working directly with clients and teams to turn their needs into technological reality. In my team, we make your dreams come true.",
+        "stats": {
+            "experience": "Years of Experience",
+            "clients": "Clients Served",
+            "projects": "Successful Projects"
+        }
+    },
+    "skills": {
+        "sectionLabel": "Skills",
+        "title": "Areas of Expertise",
+        "items": [
+            {
+                "title": "Generative AI",
+                "description": "Implementation of private Generative AI solutions for enterprises, ensuring security and customization."
+            },
+            {
+                "title": "Software Development",
+                "description": "Architecture and development of custom solutions with cutting-edge technologies and agile methodologies."
+            },
+            {
+                "title": "Digital Transformation",
+                "description": "Strategy and implementation of digitalization and business technology modernization processes."
+            },
+            {
+                "title": "Technical Leadership",
+                "description": "Management of high-performance teams with more than 100 consultants and software engineers."
+            },
+            {
+                "title": "IT Consulting",
+                "description": "Strategic technology advising, aligning technical solutions with business objectives."
+            },
+            {
+                "title": "Cloud & DevOps",
+                "description": "Design of scalable cloud infrastructures and continuous delivery processes for maximum efficiency."
+            }
+        ]
+    },
+    "experience": {
+        "sectionLabel": "Experience",
+        "title": "Professional Background",
+        "items": [
+            {
+                "role": "Chief Technology Officer (CTO)",
+                "company": "Grupo SADE",
+                "period": "Present",
+                "description": "Leading technology strategy for a consulting firm with more than 100 professionals. Managing Private Generative AI projects, software development, outsourcing and differential technologies for top-tier clients.",
+                "highlights": [
+                    "Generative AI",
+                    "Digital Transformation",
+                    "Technical Leadership",
+                    "IT Strategy"
+                ]
+            },
+            {
+                "role": "Technology Director",
+                "company": "SADE Consulting",
+                "period": "Previous",
+                "description": "Growing service portfolio and value proposition, serving more than 70 clients and developing more than 200 successful projects since its founding in 2003.",
+                "highlights": [
+                    "IT Consulting",
+                    "Software Development",
+                    "Team Management",
+                    "Client Relations"
+                ]
+            },
+            {
+                "role": "Consultant & Software Developer",
+                "company": "Professional Career",
+                "period": "+20 years",
+                "description": "Extensive experience in software development and consulting, building direct relationships with clients and technical teams to deliver high-impact solutions.",
+                "highlights": [
+                    ".NET",
+                    "Software Architecture",
+                    "Negotiation",
+                    "Project Management"
+                ]
+            }
+        ]
+    },
+    "contact": {
+        "sectionLabel": "Contact",
+        "title": "Let's Talk",
+        "description": "Looking for a technology partner that understands your business? Let's connect and explore how technology can drive your company forward.",
+        "buttons": {
+            "linkedin": "LinkedIn",
+            "website": "Grupo SADE",
+            "email": "Email"
+        },
+        "footer": {
+            "copyright": "© 2026 David Carrascosa Bolaños",
+            "tagline": "CTO · Grupo SADE · Beyond Technology"
+        }
+    }
+}

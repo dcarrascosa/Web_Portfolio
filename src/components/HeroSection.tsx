@@ -1,7 +1,10 @@
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const HeroSection = () => {
+  const { t } = useTranslation();
+
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden" style={{ background: "var(--hero-gradient)" }}>
       {/* Patrón de fondo grid */}
@@ -26,7 +29,7 @@ const HeroSection = () => {
             transition={{ delay: 0.2, duration: 0.6 }}
             className="text-primary font-heading text-sm tracking-[0.3em] uppercase mb-6"
           >
-            Chief Technology Officer
+            {t("hero.title")}
           </motion.p>
 
           <motion.h1
@@ -35,8 +38,8 @@ const HeroSection = () => {
             transition={{ delay: 0.4, duration: 0.6 }}
             className="font-heading text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-6"
           >
-            David{" "}
-            <span className="text-gradient">Carrascosa</span>
+            {t("hero.name")}{" "}
+            <span className="text-gradient">{t("hero.surname")}</span>
           </motion.h1>
 
           <motion.p
@@ -45,9 +48,8 @@ const HeroSection = () => {
             transition={{ delay: 0.6, duration: 0.6 }}
             className="text-muted-foreground text-lg md:text-xl max-w-2xl mx-auto leading-relaxed mb-4"
           >
-            +20 años liderando tecnología, consultoría y desarrollo de software.
-            Actualmente impulsando la transformación digital desde{" "}
-            <span className="text-primary font-medium">Grupo SADE</span>.
+            {t("hero.description")}{" "}
+            <span className="text-primary font-medium">{t("hero.company")}</span>.
           </motion.p>
 
           <motion.p
@@ -56,7 +58,7 @@ const HeroSection = () => {
             transition={{ delay: 0.8, duration: 0.6 }}
             className="text-muted-foreground/60 text-sm tracking-wide"
           >
-            Madrid, España
+            {t("hero.location")}
           </motion.p>
         </motion.div>
       </div>

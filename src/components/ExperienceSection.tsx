@@ -1,33 +1,10 @@
 import { motion } from "framer-motion";
-
-const experiences = [
-  {
-    role: "Chief Technology Officer (CTO)",
-    company: "Grupo SADE",
-    period: "Actualidad",
-    description:
-      "Liderando la estrategia tecnológica de una consultora con más de 100 profesionales. Dirección de proyectos de IA Generativa Privada, desarrollo de software, outsourcing y tecnologías diferenciales para clientes de primer nivel.",
-    highlights: ["IA Generativa", "Transformación Digital", "Liderazgo Técnico", "Estrategia IT"],
-  },
-  {
-    role: "Director de Tecnología",
-    company: "SADE Consultoría",
-    period: "Previo",
-    description:
-      "Crecimiento del portfolio de servicios y propuesta de valor, prestando servicio a más de 70 clientes y desarrollando más de 200 proyectos exitosos desde la fundación en 2003.",
-    highlights: ["Consultoría IT", "Desarrollo Software", "Gestión de Equipos", "Relación con Clientes"],
-  },
-  {
-    role: "Consultor & Desarrollador de Software",
-    company: "Trayectoria Profesional",
-    period: "+20 años",
-    description:
-      "Amplia experiencia en desarrollo de software y consultoría, construyendo relaciones directas con clientes y equipos técnicos para entregar soluciones de alto impacto.",
-    highlights: [".NET", "Arquitectura de Software", "Negociación", "Gestión de Proyectos"],
-  },
-];
+import { useTranslation } from "react-i18next";
 
 const ExperienceSection = () => {
+  const { t } = useTranslation();
+  const experiences = t("experience.items", { returnObjects: true });
+
   return (
     <section id="experience" className="py-24 md:py-32">
       <div className="container px-6">
@@ -38,9 +15,9 @@ const ExperienceSection = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <p className="text-primary font-heading text-sm tracking-[0.2em] uppercase mb-3">Trayectoria</p>
+            <p className="text-primary font-heading text-sm tracking-[0.2em] uppercase mb-3">{t("experience.sectionLabel")}</p>
             <h2 className="font-heading text-3xl md:text-5xl font-bold mb-12">
-              Experiencia profesional
+              {t("experience.title")}
             </h2>
           </motion.div>
 
@@ -49,7 +26,7 @@ const ExperienceSection = () => {
             <div className="absolute left-0 md:left-8 top-0 bottom-0 w-px bg-border" />
 
             <div className="space-y-12">
-              {experiences.map((exp, i) => (
+              {Array.isArray(experiences) && experiences.map((exp: any, i: number) => (
                 <motion.div
                   key={i}
                   initial={{ opacity: 0, y: 30 }}
@@ -73,7 +50,7 @@ const ExperienceSection = () => {
                     </div>
                     <p className="text-muted-foreground leading-relaxed mb-4">{exp.description}</p>
                     <div className="flex flex-wrap gap-2">
-                      {exp.highlights.map((tag) => (
+                      {Array.isArray(exp.highlights) && exp.highlights.map((tag: string) => (
                         <span
                           key={tag}
                           className="text-xs font-medium px-3 py-1 rounded-full bg-primary/10 text-primary border border-primary/20"

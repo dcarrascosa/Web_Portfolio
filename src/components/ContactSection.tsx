@@ -1,7 +1,10 @@
 import { motion } from "framer-motion";
 import { Linkedin, Globe, Mail } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const ContactSection = () => {
+  const { t } = useTranslation();
+
   return (
     <section id="contact" className="py-24 md:py-32">
       <div className="container px-6">
@@ -12,13 +15,12 @@ const ContactSection = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <p className="text-primary font-heading text-sm tracking-[0.2em] uppercase mb-3">Contacto</p>
+            <p className="text-primary font-heading text-sm tracking-[0.2em] uppercase mb-3">{t("contact.sectionLabel")}</p>
             <h2 className="font-heading text-3xl md:text-5xl font-bold mb-6">
-              Hablemos
+              {t("contact.title")}
             </h2>
             <p className="text-muted-foreground text-lg leading-relaxed mb-12">
-              ¿Buscas un partner tecnológico que entienda tu negocio? 
-              Conectemos y exploremos cómo la tecnología puede impulsar tu empresa.
+              {t("contact.description")}
             </p>
           </motion.div>
 
@@ -36,7 +38,7 @@ const ContactSection = () => {
               className="inline-flex items-center gap-3 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-heading font-medium hover:opacity-90 transition-opacity"
             >
               <Linkedin className="w-5 h-5" />
-              LinkedIn
+              {t("contact.buttons.linkedin")}
             </a>
             <a
               href="https://www.grupo-sade.com"
@@ -45,14 +47,14 @@ const ContactSection = () => {
               className="inline-flex items-center gap-3 px-6 py-3 rounded-lg border border-border text-foreground font-heading font-medium hover:border-primary/50 transition-colors"
             >
               <Globe className="w-5 h-5" />
-              Grupo SADE
+              {t("contact.buttons.website")}
             </a>
             <a
               href="mailto:contacto@grupo-sade.com"
               className="inline-flex items-center gap-3 px-6 py-3 rounded-lg border border-border text-foreground font-heading font-medium hover:border-primary/50 transition-colors"
             >
               <Mail className="w-5 h-5" />
-              Email
+              {t("contact.buttons.email")}
             </a>
           </motion.div>
         </div>
@@ -62,8 +64,8 @@ const ContactSection = () => {
       <div className="container px-6 mt-24">
         <div className="section-divider mb-8" />
         <div className="flex flex-col md:flex-row items-center justify-between text-muted-foreground/50 text-sm">
-          <p className="font-heading">© 2026 David Carrascosa Bolaños</p>
-          <p>CTO · Grupo SADE · Beyond Technology</p>
+          <p className="font-heading">{t("contact.footer.copyright")}</p>
+          <p>{t("contact.footer.tagline")}</p>
         </div>
       </div>
     </section>

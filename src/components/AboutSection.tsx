@@ -57,8 +57,8 @@ const AboutSection = () => {
                   transition={{ delay: 0.3 + i * 0.1, duration: 0.5 }}
                   className="bg-card border border-border rounded-lg p-5 flex items-center gap-4 border-glow"
                 >
-                  <div className="w-10 h-10 rounded-md bg-primary/10 flex items-center justify-center flex-shrink-0">
-                    <stat.icon className="w-5 h-5 text-primary" />
+                  <div className="w-10 h-10 rounded-md bg-accent/10 flex items-center justify-center flex-shrink-0">
+                    <stat.icon className="w-5 h-5 text-accent" />
                   </div>
                   <div>
                     <p className="font-heading text-2xl font-bold">{stat.value}</p>

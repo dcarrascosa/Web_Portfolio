@@ -53,7 +53,7 @@ const ExperienceSection = () => {
                       {Array.isArray(exp.highlights) && exp.highlights.map((tag: string) => (
                         <span
                           key={tag}
-                          className="text-xs font-medium px-3 py-1 rounded-full bg-primary/10 text-primary border border-primary/20"
+                          className="text-xs font-medium px-3 py-1 rounded-full bg-accent/10 text-accent border border-accent/20"
                         >
                           {tag}
                         </span>

@@ -39,7 +39,7 @@ const AboutSection = () => {
                 {t("about.paragraph1")}
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                {t("about.paragraph2")} <span className="text-foreground font-medium">{t("about.paragraph2Company")}</span>,
+                {t("about.paragraph2")} <span className="text-foreground font-medium">{t("about.paragraph2Company")}</span>,{" "}
                 {t("about.paragraph2End")}
               </p>
               <p className="text-muted-foreground leading-relaxed">

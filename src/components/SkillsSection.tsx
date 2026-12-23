@@ -1,8 +1,10 @@
 import { motion } from "framer-motion";
-import { Brain, Code, Shield, Workflow, Cloud, Users } from "lucide-react";
+import { Brain, Code, Shield, Workflow, Cloud, Users, type LucideIcon } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
-const iconMap: { [key: string]: any } = {
+type SkillItem = { title: string; description: string };
+
+const iconMap: { [key: string]: LucideIcon } = {
   Brain,
   Code,
   Workflow,
@@ -13,6 +15,7 @@ const iconMap: { [key: string]: any } = {
 
 const SkillsSection = () => {
   const { t } = useTranslation();
+  const skills = t("skills.items", { returnObjects: true }) as SkillItem[];
 
   return (
     <section id="skills" className="py-24 md:py-32 bg-card/50">
@@ -32,7 +35,7 @@ const SkillsSection = () => {
           </motion.div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {t("skills.items", { returnObjects: true }).map((skill: any, i: number) => {
+            {skills.map((skill, i) => {
               const iconKey = ["Brain", "Code", "Workflow", "Users", "Shield", "Cloud"][i];
               const IconComponent = iconMap[iconKey];
 

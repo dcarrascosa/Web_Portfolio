@@ -28,13 +28,13 @@ const LanguageSwitcher = () => {
             <DropdownMenuContent align="end">
                 <DropdownMenuItem
                     onClick={() => toggleLanguage("es")}
-                    className={i18n.language === "es" ? "bg-primary/10" : ""}
+                    className={i18n.language === "es" ? "bg-accent/10" : ""}
                 >
                     Español
                 </DropdownMenuItem>
                 <DropdownMenuItem
                     onClick={() => toggleLanguage("en")}
-                    className={i18n.language === "en" ? "bg-primary/10" : ""}
+                    className={i18n.language === "en" ? "bg-accent/10" : ""}
                 >
                     English
                 </DropdownMenuItem>

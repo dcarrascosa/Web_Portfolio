@@ -48,8 +48,8 @@ const SkillsSection = () => {
                   transition={{ delay: i * 0.1, duration: 0.5 }}
                   className="bg-background border border-border rounded-lg p-6 hover:border-primary/30 transition-all group"
                 >
-                  <div className="w-11 h-11 rounded-lg bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
-                    <IconComponent className="w-5 h-5 text-primary" />
+                  <div className="w-11 h-11 rounded-lg bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors">
+                    <IconComponent className="w-5 h-5 text-accent" />
                   </div>
                   <h3 className="font-heading text-lg font-semibold mb-2">{skill.title}</h3>
                   <p className="text-muted-foreground text-sm leading-relaxed">{skill.description}</p>

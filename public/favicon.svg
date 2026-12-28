@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#1f2937"/>
-  <text x="32" y="36" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" alignment-baseline="middle">DCB</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#16365C"/>
+  <g transform="translate(106,106) scale(2.5)">
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M20,12 H62 A48,48 0 0 1 62,108 H20 Z M37,29 V91 H62 A31,31 0 0 0 62,29 Z"/>
+  <path fill="#F0742A" d="M79.3,85.7 A31,31 0 0 1 37,78.3 L37,41.7 A31,31 0 0 1 79.3,34.3 L71.5,45.9 A17,17 0 1 0 71.5,74.1 Z"/></g></svg>

@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import LanguageSwitcher from "./LanguageSwitcher";
+import Logo from "./Logo";
 
 const Navbar = () => {
   const { t } = useTranslation();
@@ -29,8 +30,8 @@ const Navbar = () => {
         }`}
     >
       <div className="container px-6 flex items-center justify-between h-16">
-        <a href="#" className="font-heading font-bold text-lg tracking-tight">
-          DC<span className="text-primary">.</span>
+        <a href="#">
+          <Logo className="h-9 w-auto" />
         </a>
         <div className="hidden md:flex items-center gap-8">
           {links.map((link) => (

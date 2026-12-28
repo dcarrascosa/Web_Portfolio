@@ -23,6 +23,8 @@ jobs:
         with:
           bun-version: 1.4.5
       - run: bun install --frozen-lockfile
+      - name: Lint
+        run: bun run lint
       - name: Types
         run: bun run typecheck
       - name: Build

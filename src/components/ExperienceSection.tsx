@@ -1,6 +1,14 @@
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 
+type ExperienceItem = {
+  role: string;
+  company: string;
+  period: string;
+  description: string;
+  highlights: string[];
+};
+
 const ExperienceSection = () => {
   const { t } = useTranslation();
   const experiences = t("experience.items", { returnObjects: true });
@@ -26,7 +34,7 @@ const ExperienceSection = () => {
             <div className="absolute left-0 md:left-8 top-0 bottom-0 w-px bg-border" />
 
             <div className="space-y-12">
-              {Array.isArray(experiences) && experiences.map((exp: any, i: number) => (
+              {Array.isArray(experiences) && experiences.map((exp: ExperienceItem, i: number) => (
                 <motion.div
                   key={i}
                   initial={{ opacity: 0, y: 30 }}
@@ -50,7 +58,7 @@ const ExperienceSection = () => {
                     </div>
                     <p className="text-muted-foreground leading-relaxed mb-4">{exp.description}</p>
                     <div className="flex flex-wrap gap-2">
-                      {Array.isArray(exp.highlights) && exp.highlights.map((tag: string) => (
+                      {Array.isArray(exp.highlights) && exp.highlights.map((tag) => (
                         <span
                           key={tag}
                           className="text-xs font-medium px-3 py-1 rounded-full bg-accent/10 text-accent border border-accent/20"
